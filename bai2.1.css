@@ -1,0 +1,42 @@
+body {
+    background-color: #ccffff;
+    font-family: Arial, sans-serif;
+}
+form {
+    width: 800px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+h1 {
+    background-color: orangered;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: -20px -20px 20px -20px;
+}
+label {
+    font-weight: bold;
+}
+.hobby-label {
+    display: inline-block;
+    width: 150px;
+    color: orangered;
+    margin-bottom: 5px;
+}
+.hobby-group {
+    margin: -35px 0 20px 80px;
+}
+input[type="text"],
+input[type="email"] {
+    width: 300px;
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 16px;
+    margin: 5px;
+}

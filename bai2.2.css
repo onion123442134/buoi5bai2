@@ -1,0 +1,42 @@
+body {
+    background-color: #ffffcc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h2 {
+    background-color: #ccffcc;
+    color: blue;
+    padding: 10px;
+}
+form {
+    width: 500px;
+    margin: 0 auto;
+    border: 2px solid #716f6f;
+    padding: 10px;
+}
+label {
+    display: inline-block;
+    width: 90px;
+    margin-top: 10px;
+    vertical-align: top;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 250px;
+    padding: 4px;
+    margin-top: 5px;
+}
+textarea {
+    height: 60px;
+}
+.buttons {
+    margin-top: 15px;
+    text-align: center;
+}
+.buttons input {
+    width: 80px;
+    padding: 5px;
+}
